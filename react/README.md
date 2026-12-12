@@ -10,3 +10,14 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjetas de partido
+
+La portada muestra los 12 partidos debajo de los equipos, una tarjeta por partido (`TarjetaPartido`):
+
+- **Con ganador:** su nombre va en negrita y verde oscuro, con "(Ganó)" al lado.
+- **Empate:** marcador y "Empate" en negrita.
+- **Sin jugar:** "vs" y la etiqueta amarilla "Por jugarse".
+
+Probar: `npm test` (criterios CA-1 a CA-4) y `npm run e2e` (HU-1).
+Spec: `specs/tarjeta-partido/spec.md`.
