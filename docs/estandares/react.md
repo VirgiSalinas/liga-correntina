@@ -34,7 +34,7 @@ src/
 
 ## Límites propios
 
-- Componente: máximo 60 líneas de JSX + lógica.
+- Componente: máximo 50 líneas de JSX + lógica.
 - Props: máximo 5. Más → agrupar en un objeto tipado.
 
 ## TypeScript
@@ -48,3 +48,4 @@ src/
 - Vitest + Testing Library. Se busca por rol/label (`getByRole`), no por clase CSS.
 - E2E con Playwright en `e2e/`.
 - Comandos: `npm test`, `npm run e2e`.
+- Lo que se muestra con color también se dice con texto
