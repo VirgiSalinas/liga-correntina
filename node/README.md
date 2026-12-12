@@ -24,3 +24,11 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev` (puerto 3000)
+
+## Qué hace
+
+- `POST /partidos` recibe `fecha`, `local`, `visitante`, `golesLocal` y `golesVisitante`. Completa el partido si estaba pendiente o lo crea si no existe, y responde `201`.
+- Si un dato es inválido o el partido ya tiene resultado, responde `400` con `{ "error": "..." }`, que nombra el campo.
+- `GET /equipos/{id}/partidos` devuelve los partidos del equipo por fecha; los pendientes tienen los goles en `null`. Si el equipo no existe, responde `404`.
+
+Cómo probarlo: `npm test` y `npm run e2e`. Detalle en `specs/resultados-y-partidos/spec.md`.
